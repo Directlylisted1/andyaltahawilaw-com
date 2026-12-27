@@ -164,7 +164,7 @@ section { padding-block: 0; }
 .float-btn:hover { background: var(--color-accent); }
 
 /* ---------- inner pages ---------- */
-.page-head { padding-block: var(--space-3xl) var(--space-2xl); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.page-head { padding-block: var(--space-2xl) var(--space-xl); border-bottom: var(--rule-bar) solid var(--color-ink); }
 .page-head h1 { font-size: var(--text-display-s); max-width: 24ch; }
 .page-head .facts { margin-bottom: var(--space-lg); }
 .page-head .lead { margin-top: var(--space-lg); color: var(--color-ink-2); }
@@ -235,3 +235,4 @@ section { padding-block: 0; }
 
 /* ---------- 404 ---------- */
 .notfound { min-height: 60svh; display: grid; place-items: center; text-align: center; padding-block: var(--section-gap-s); }
+/* Hallmark · user ask 2026-12-27 · tightened vertical rhythm: section gaps 120/144/176 -> 72/88/112 (and smaller on tablet/mobile), page-head trimmed */
